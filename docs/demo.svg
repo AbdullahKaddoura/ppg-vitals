@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="665" height="431"
+     viewBox="0 0 665 431" role="img" aria-label="ppg-vitals">
+  <style>
+    text { font: 13px ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo,
+            Consolas, monospace; white-space: pre; }
+    .title { fill: #6e7681; font-size: 12px; }
+  </style>
+  <rect width="665" height="431" rx="10" fill="#0d1117"/>
+  <rect width="665" height="48" rx="10" fill="#161b22"/>
+  <rect y="38" width="665" height="10" fill="#161b22"/>
+  <line x1="0" y1="48" x2="665" y2="48" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="24" r="6" fill="#ff5f57"/><circle cx="41" cy="24" r="6" fill="#febc2e"/><circle cx="60" cy="24" r="6" fill="#28c840"/>
+  <text class="title" x="332.5" y="28" text-anchor="middle">ppg-vitals</text>
+  <text x="22" y="54" fill="#e6edf3" xml:space="preserve">$ ppg-vitals recording.csv --fs 100 --red red --ir ir</text><text x="22" y="75" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="96" fill="#6e7681" xml:space="preserve">  recording.csv · 60s @ 100 Hz</text><text x="22" y="117" fill="#79b8ff" xml:space="preserve">  █▆▅▂▂▂▂▂▆▅▃▁▂▁█▅▃▂▂▂▂▂▅▇▃▂▂▂▂▇▄▄▁▂▂▂▂▃▇▄▃▂▃▃▂▁▂▆▇▃▂▂▁▁█▃▄▂▂▃</text><text x="22" y="138" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="159" fill="#7ee787" xml:space="preserve">  signal quality    0.75  perfusion 0.38 · regularity 0.88 · template 1.00</text><text x="22" y="180" fill="#e6edf3" xml:space="preserve">  pulse rate        67 bpm  68 beats</text><text x="22" y="201" fill="#e6edf3" xml:space="preserve">  variability       SDNN 33 ms · RMSSD 43 ms · pNN50 18%</text><text x="22" y="222" fill="#e3b341" xml:space="preserve">  spo2              97.0%  R=0.522  (uncalibrated — trend only)</text><text x="22" y="243" fill="#6e7681" xml:space="preserve">  morphology        upstroke 100 ms · AI 0.44 · 67 beats analysed</text><text x="22" y="264" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="285" fill="#e6edf3" xml:space="preserve">$ ppg-vitals motion_artefact.csv --fs 100</text><text x="22" y="306" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="327" fill="#ff7b72" xml:space="preserve">  signal quality    0.39  perfusion 1.00 · regularity 0.06 · template 0.81</text><text x="22" y="348" fill="#c9d1d9" xml:space="preserve"></text><text x="22" y="369" fill="#ff7b72" xml:space="preserve">  Quality below threshold — vitals withheld.</text><text x="22" y="390" fill="#6e7681" xml:space="preserve">  Check sensor contact, keep still, and re-record.</text>
+</svg>
